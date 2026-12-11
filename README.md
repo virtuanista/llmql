@@ -1,9 +1,6 @@
 <p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-oscuro.webp">
-  <img src="docs/hero-claro.webp" width="100%" alt="LLMQL en la terminal: una pregunta en lenguaje natural, el SQL generado y el resultado">
-</picture>
+<img src="docs/hero.webp" width="100%" alt="LLMQL en la terminal: una pregunta en lenguaje natural, el SQL generado y el resultado">
 
 <h1 align="center">LLMQL</h1>
 
@@ -115,4 +112,4 @@ Siguiente iteración: pasar al modelo el esquema real de la base, añadir tests 
 
 ---
 
-<p align="center">Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a></p>
+<p align="center">Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a> · <a href="https://virtuanista.github.io/">Portafolio</a> · <a href="https://virtuanista.github.io/p/llmql/">Ficha del proyecto</a></p>

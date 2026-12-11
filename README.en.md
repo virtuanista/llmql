@@ -1,9 +1,6 @@
 <p align="center"><a href="README.md">Español</a> · <b>English</b></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-oscuro.webp">
-  <img src="docs/hero-claro.webp" width="100%" alt="LLMQL in the terminal: a natural-language question, the generated SQL and the result">
-</picture>
+<img src="docs/hero.webp" width="100%" alt="LLMQL in the terminal: a natural-language question, the generated SQL and the result">
 
 <h1 align="center">LLMQL</h1>
 
@@ -115,4 +112,4 @@ Next iteration: pass the real schema to the model, add tests and a question set 
 
 ---
 
-<p align="center">Made by <a href="https://github.com/virtuanista">Pepe Alvar</a></p>
+<p align="center">Made by <a href="https://github.com/virtuanista">Pepe Alvar</a> · <a href="https://virtuanista.github.io/en/">Portfolio</a> · <a href="https://virtuanista.github.io/en/p/llmql/">Project page</a></p>
